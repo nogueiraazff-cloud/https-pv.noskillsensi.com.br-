@@ -1,0 +1,6 @@
+{
+  "name": "Noskill Sensi - Assistente Virtual",
+  "description": "Assistente virtual interativo estilo Instagram Direct para apresentação do Noskill Sensi com fluxo dinâmico de mensagens, vídeo demonstrativo e redirecionamento com rastreio de UTMs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
